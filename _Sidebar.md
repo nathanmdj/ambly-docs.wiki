@@ -1,2 +1,2 @@
 # Test 1
-# Test 2
+# [Page 2](https://github.com/nathanmdj/ambly-docs/wiki/Page-2)
